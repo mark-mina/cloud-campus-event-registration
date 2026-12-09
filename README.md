@@ -1,3 +1,8 @@
+| Full Name | Seat Number | Department | GitHub Username |
+| :--- | :--- | :--- | :--- |
+| Mohamed Ahmed Almaz | 57879 | عربي | MuAlmaz |
+| Mark Mina Sidhom Farid | 29671 | English | mark-mina |
+
 ## Problem Statement
 Campus clubs and academic departments frequently rely on paper sign-up sheets at hallway booths or scattered social media links to manage event registrations, resulting in inaccurate headcounts and overcrowded lecture halls. Meanwhile, students often discover seminars, career talks, or workshops after registration has already closed because there is no single place to view upcoming campus activities.
 
